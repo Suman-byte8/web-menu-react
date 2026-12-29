@@ -9,7 +9,7 @@ function BrandNote() {
         className="pointer-events-none absolute inset-x-0 -top-16 mx-auto size-48 animate-breathe rounded-full bg-ember/15 blur-3xl"
       />
       <Icon name="format_quote" filled className="text-[28px] text-ember" />
-      <p className="mt-1 font-headline text-title-lg text-balance text-white">{BRAND.quote}</p>
+      <p className="mt-1 font-headline text-title-lg text-balance text-ink">{BRAND.quote}</p>
       <p className="mt-1.5 font-body text-body-sm text-smoke">{BRAND.note}</p>
     </div>
   )

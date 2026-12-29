@@ -25,14 +25,14 @@ function DishTile({ href, name, icon, category, diets, price, className }) {
           <DietDots diets={diets} size="sm" className="mt-1" />
         </div>
 
-        <h3 className="mt-3 line-clamp-2 font-headline text-title-md font-semibold text-white">
+        <h3 className="mt-3 line-clamp-2 font-headline text-title-md font-semibold text-ink">
           {name}
           <span className="sr-only"> ({dietLabels(diets)})</span>
         </h3>
         {category && <p className="mt-0.5 truncate font-body text-label-sm text-smoke">{category}</p>}
 
         <div className="mt-auto flex items-center justify-between gap-2 pt-3">
-          <span className="font-headline text-title-md font-bold whitespace-nowrap text-white tabular-nums">
+          <span className="font-headline text-title-md font-bold whitespace-nowrap text-ink tabular-nums">
             {formatPriceRange(price)}
           </span>
           <span className="fill-ember flex size-8 shrink-0 items-center justify-center rounded-[10px] transition-transform duration-300 ease-swift group-hover:scale-110">

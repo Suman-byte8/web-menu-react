@@ -98,7 +98,7 @@ function CategoryTabs({ categories }) {
               'flex h-9 shrink-0 items-center gap-1.5 rounded-xl border pr-3.5 pl-2.5 font-body text-label-md whitespace-nowrap transition-all duration-300 ease-swift active:scale-95',
               isActive
                 ? 'glass-active font-bold'
-                : 'border-white/8 bg-white/5 text-mist hover:bg-white/10 hover:text-white',
+                : 'border-ink/8 bg-ink/5 text-mist hover:bg-ink/10 hover:text-ink',
             )}
           >
             <Icon name={categoryIcon(category)} className={cn('text-[17px]', isActive ? 'text-honey' : 'text-smoke')} />

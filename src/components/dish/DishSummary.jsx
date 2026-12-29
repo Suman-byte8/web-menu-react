@@ -16,7 +16,7 @@ function Row({ label, children }) {
   return (
     <div className="flex items-center justify-between gap-4 py-2.5">
       <span className="font-body text-body-md text-mist">{label}</span>
-      <span className="text-right font-body text-body-md font-semibold text-white">{children}</span>
+      <span className="text-right font-body text-body-md font-semibold text-ink">{children}</span>
     </div>
   )
 }
@@ -36,7 +36,7 @@ function DishSummary({ dish, choice, onChoose }) {
     <section className="glass-panel stagger flex animate-enter flex-col rounded-[30px] p-5 md:p-6" style={{ '--i': 1 }}>
       <div className="flex flex-wrap items-center gap-1.5">
         {dish.diets.map((diet) => (
-          <span key={diet} className={cn('badge border px-2.5 py-1 font-bold text-white', DIET_TAGS[diet])}>
+          <span key={diet} className={cn('badge border px-2.5 py-1 font-bold text-ink', DIET_TAGS[diet])}>
             <DietMark diet={diet} size="sm" />
             {DIETS[diet].label}
           </span>
@@ -44,7 +44,7 @@ function DishSummary({ dish, choice, onChoose }) {
         {dish.badge && <LabelBadge tone="accent">{dish.badge}</LabelBadge>}
       </div>
 
-      <h1 className="mt-3 font-headline text-display-md-mobile text-balance text-white md:text-display-md">
+      <h1 className="mt-3 font-headline text-display-md-mobile text-balance text-ink md:text-display-md">
         {dish.name}
       </h1>
 
@@ -66,8 +66,8 @@ function DishSummary({ dish, choice, onChoose }) {
       )}
 
       {hasVersions && (
-        <div className="mt-4 border-t border-white/10 pt-4">
-          <h2 className="mb-3 font-headline text-title-md text-white">Available as</h2>
+        <div className="mt-4 border-t border-ink/10 pt-4">
+          <h2 className="mb-3 font-headline text-title-md text-ink">Available as</h2>
           <div role="radiogroup" aria-label="Versions" className="flex flex-wrap gap-2">
             {options.map((option, index) => {
               const active = index === choice
@@ -80,7 +80,7 @@ function DishSummary({ dish, choice, onChoose }) {
                   onClick={() => onChoose(index)}
                   className={cn(
                     'flex h-10 items-center gap-1.5 rounded-xl border px-4 font-body text-label-md transition-all duration-300 ease-swift active:scale-95',
-                    active ? 'fill-ember border-transparent font-bold' : 'border-white/12 bg-white/5 text-mist hover:text-white',
+                    active ? 'fill-ember border-transparent font-bold' : 'border-ink/12 bg-ink/5 text-mist hover:text-ink',
                   )}
                 >
                   {option.diet && <DietMark diet={option.diet} size="sm" className={cn(active && 'bg-white')} />}
@@ -95,14 +95,14 @@ function DishSummary({ dish, choice, onChoose }) {
         </div>
       )}
 
-      <div className="mt-4 divide-y divide-white/8 border-t border-white/10">
+      <div className="mt-4 divide-y divide-ink/8 border-t border-ink/10">
         <Row label="Style">{dish.style}</Row>
         <Row label="Served at">{dish.availability}</Row>
       </div>
 
       {dish.ingredients.length > 0 && (
-        <div className="border-t border-white/10 pt-4">
-          <h2 className="mb-2.5 font-headline text-title-md text-white">Ingredients</h2>
+        <div className="border-t border-ink/10 pt-4">
+          <h2 className="mb-2.5 font-headline text-title-md text-ink">Ingredients</h2>
           <ul className="flex flex-wrap gap-1.5">
             {dish.ingredients.map((ingredient) => (
               <li key={ingredient} className="tag font-body text-label-md text-mist">

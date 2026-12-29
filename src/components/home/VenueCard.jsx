@@ -40,12 +40,12 @@ function VenueCard({ href, accent = 'ember', badge, title, description, detail, 
         large={large}
         scrim="none"
         className={cn(
-          'rounded-[28px] border border-white/8 shadow-xl shadow-black/50',
+          'rounded-[28px] border border-ink/8 shadow-lg shadow-ink/12',
           large ? 'h-72 md:h-full md:min-h-80' : 'h-64',
         )}
         imgClassName="transition-transform duration-700 ease-relaxed group-hover:scale-105"
       >
-        <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-night via-night/45 to-night/5" />
+        <div className="pointer-events-none absolute inset-0 bg-linear-to-t from-page via-page/45 to-page/5" />
         <div className={cn('pointer-events-none absolute inset-0', theme.glow)} />
 
         <Pill
@@ -57,7 +57,7 @@ function VenueCard({ href, accent = 'ember', badge, title, description, detail, 
           {badge.label}
         </Pill>
 
-        {large && <Arrow className="glass absolute top-3 right-3 size-10 text-white group-hover:fill-ember" />}
+        {large && <Arrow className="glass absolute top-3 right-3 size-10 text-ink group-hover:fill-ember" />}
 
         <div
           className={cn(
@@ -66,7 +66,7 @@ function VenueCard({ href, accent = 'ember', badge, title, description, detail, 
           )}
         >
           <div className="flex items-center justify-between gap-2">
-            <h3 className={cn('font-headline text-white', large ? 'text-headline-lg-mobile' : 'text-title-md font-bold')}>
+            <h3 className={cn('font-headline text-ink', large ? 'text-headline-lg-mobile' : 'text-title-md font-bold')}>
               {title}
             </h3>
             {!large && <Arrow className="fill-ember size-7" />}

@@ -17,7 +17,7 @@ import { Icon } from '../UI/index.js'
 /** Location pill on the right of the home header. */
 function LocationTag() {
   return (
-    <span className="glass flex h-11 items-center gap-1.5 rounded-full pr-4 pl-3 font-body text-label-md font-bold tracking-[0.14em] text-white">
+    <span className="glass flex h-11 items-center gap-1.5 rounded-full pr-4 pl-3 font-body text-label-md font-bold tracking-[0.14em] text-ink">
       <Icon name="location_on" filled className="text-[18px] text-ember" />
       {BRAND.city}
     </span>

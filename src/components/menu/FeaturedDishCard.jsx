@@ -31,7 +31,7 @@ function FeaturedDishCard({ dish, icon, linked = false }) {
             ))}
             {badge && <LabelBadge tone={badge.tone}>{badge.label}</LabelBadge>}
           </div>
-          <h3 className="mt-3 font-headline text-headline-md-mobile text-white">
+          <h3 className="mt-3 font-headline text-headline-md-mobile text-ink">
             {name}
             <span className="sr-only"> ({dietLabels(diets)})</span>
           </h3>

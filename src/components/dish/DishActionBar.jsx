@@ -17,7 +17,7 @@ function DishActionBar({ dish, choice }) {
           <span className="block truncate font-body text-label-sm text-smoke">
             {option ? option.label : 'Ask our staff to order'}
           </span>
-          <span className="font-headline text-headline-md-mobile font-extrabold text-white tabular-nums">
+          <span className="font-headline text-headline-md-mobile font-extrabold text-ink tabular-nums">
             {formatPrice(option ? option.price : dish.price.min)}
           </span>
         </div>

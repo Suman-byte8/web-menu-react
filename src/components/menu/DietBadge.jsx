@@ -10,7 +10,7 @@ const SIZES = {
 /** Glass "▣ VEG" / "▣ NON-VEG" badge used on photos. */
 function DietBadge({ diet, size = 'sm' }) {
   return (
-    <span className={cn('badge glass font-bold text-white', SIZES[size])}>
+    <span className={cn('badge glass font-bold text-ink', SIZES[size])}>
       <DietMark diet={diet} size="sm" />
       {DIETS[diet].label}
     </span>

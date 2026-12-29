@@ -8,7 +8,7 @@ function EmptyState({ icon, title, children }) {
           <Icon name={icon} className="text-[30px]" />
         </span>
       )}
-      <h2 className="mb-1 font-headline text-title-lg text-white">{title}</h2>
+      <h2 className="mb-1 font-headline text-title-lg text-ink">{title}</h2>
       {children && <p className="max-w-xs font-body text-body-sm text-mist">{children}</p>}
     </div>
   )

@@ -22,7 +22,7 @@ function TextItemCard({ dish, linked = false }) {
         <div className="min-w-0">
           <div className="flex items-start gap-2">
             <DietDots diets={diets} className="mt-1" />
-            <h3 className="font-headline text-title-md font-bold text-white">
+            <h3 className="font-headline text-title-md font-bold text-ink">
               {name}
               <span className="sr-only"> ({dietLabels(diets)})</span>
             </h3>
@@ -51,7 +51,7 @@ function TextItemCard({ dish, linked = false }) {
       </div>
 
       {hasFooter && (
-        <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-white/6 pt-2.5">
+        <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-ink/6 pt-2.5">
           {highlight && (
             <NoteChip icon={noteIcon(highlight.label)} size="sm">
               {highlight.label}

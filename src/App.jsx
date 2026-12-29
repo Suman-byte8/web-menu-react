@@ -18,8 +18,8 @@ const page = (path, load) => ({
 const router = createBrowserRouter([
   {
     element: <RootLayout />,
-    // Shown for a moment before the first page is ready (same dark as the logo screen).
-    hydrateFallbackElement: <div className="fixed inset-0 bg-night" />,
+    // Shown for a moment before the first page is ready (same white as the logo screen).
+    hydrateFallbackElement: <div className="fixed inset-0 bg-page" />,
     children: [
       {
         // Pages with the bottom navigation dock

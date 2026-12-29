@@ -13,11 +13,11 @@ function ResultRow({ result }) {
     <li>
       <Link
         to={result.href}
-        className="group flex items-center gap-3 rounded-2xl p-2 transition-colors hover:bg-white/5 focus-visible:outline-2 focus-visible:outline-ember"
+        className="group flex items-center gap-3 rounded-2xl p-2 transition-colors hover:bg-ink/5 focus-visible:outline-2 focus-visible:outline-ember"
       >
         <DishIcon icon={result.icon} />
         <div className="min-w-0 flex-1">
-          <p className="truncate font-headline text-title-md font-semibold text-white">
+          <p className="truncate font-headline text-title-md font-semibold text-ink">
             {result.name}
             <span className="sr-only"> ({dietLabels(result.diets)})</span>
           </p>
@@ -26,7 +26,7 @@ function ResultRow({ result }) {
             <span className="text-honey">{result.menu}</span>· {result.category}
           </p>
         </div>
-        <span className="shrink-0 font-headline text-title-md font-bold text-white tabular-nums">
+        <span className="shrink-0 font-headline text-title-md font-bold text-ink tabular-nums">
           {formatPriceRange(result.price)}
         </span>
         <Icon name="chevron_right" className="shrink-0 text-[20px] text-smoke group-hover:text-ember" />

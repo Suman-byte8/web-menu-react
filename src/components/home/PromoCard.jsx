@@ -24,7 +24,7 @@ function PromoCard() {
           <Icon name="local_fire_department" filled className="text-[15px] text-ember" />
           {label}
         </span>
-        <p className="mt-2 font-headline text-headline-lg-mobile text-white">
+        <p className="mt-2 font-headline text-headline-lg-mobile text-ink">
           {title}
           <span className="block text-gradient-ember">{titleAccent}</span>
         </p>
@@ -40,7 +40,7 @@ function PromoCard() {
 
       {dish && (
         <span className="glass absolute top-3 right-3 z-10 flex size-16 items-center justify-center rounded-full text-center">
-          <span className="font-headline text-title-md font-extrabold text-white tabular-nums">
+          <span className="font-headline text-title-md font-extrabold text-ink tabular-nums">
             {formatPrice(dish.price.min)}
           </span>
         </span>

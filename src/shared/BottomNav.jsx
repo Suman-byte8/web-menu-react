@@ -20,7 +20,7 @@ function NavItem({ href, icon, label }) {
           {isActive && (
             <span
               aria-hidden="true"
-              className="absolute top-1 left-1/2 size-10 -translate-x-1/2 rounded-full bg-ember/25 blur-xl"
+              className="absolute top-1 left-1/2 size-10 -translate-x-1/2 rounded-full bg-ember/15 blur-xl"
             />
           )}
           <Icon
@@ -28,7 +28,7 @@ function NavItem({ href, icon, label }) {
             filled={isActive}
             className={cn(
               'relative text-[22px] transition-all duration-300 ease-swift',
-              isActive && 'animate-pop drop-shadow-[0_0_8px_rgb(255_138_0/0.8)]',
+              isActive && 'animate-pop',
             )}
           />
           <span className="relative text-[10px] leading-3 font-semibold tracking-wide">{label}</span>

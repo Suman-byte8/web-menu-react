@@ -9,12 +9,12 @@ const SCRIMS = {
 }
 
 /**
- * Colour-graded image with an optional dark scrim and overlaid content.
+ * Colour-graded image with an optional light scrim and overlaid content.
  *   large    try a sharper copy first (full-width photos), then the normal one
  *   scrim    "soft" | "strong" | "none"
  *   eager    load straight away (photos above the fold)
  * If there is no image, or it fails to load, the image is dropped and
- * `fallback` (if any) shows on the dark backdrop instead, so the card never
+ * `fallback` (if any) shows on the plain backdrop instead, so the card never
  * shows a broken-image icon or stray alt text.
  */
 function ImageOverlay({ src, alt, scrim = 'soft', large = false, eager = false, fallback, className, imgClassName, children }) {
@@ -23,7 +23,7 @@ function ImageOverlay({ src, alt, scrim = 'soft', large = false, eager = false, 
   const current = sources[attempt]
 
   return (
-    <div className={cn('relative overflow-hidden bg-graphite', className)}>
+    <div className={cn('relative overflow-hidden bg-sand', className)}>
       {current ? (
         <img
           src={current}

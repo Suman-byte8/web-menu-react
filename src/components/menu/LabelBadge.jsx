@@ -3,7 +3,7 @@ import { Icon } from '../../UI/index.js'
 
 const TONES = {
   accent: 'fill-ember',
-  glass: 'glass text-white',
+  glass: 'glass text-ink',
   gold: 'glass text-gold',
 }
 

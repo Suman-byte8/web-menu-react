@@ -1,7 +1,7 @@
 import { cn } from '../lib/cn.js'
 
 /**
- * Page shell: ambient lit background, the page's header and a centred column.
+ * Page shell: white background, the page's header and a centred column.
  *   mainClassName  gap and top padding of the column (replaces the default)
  *   withDock       leaves room at the bottom for the floating navigation
  */
@@ -9,7 +9,7 @@ function PageLayout({ header, mainClassName = 'gap-6 pt-4', withDock = true, chi
   return (
     <div
       className={cn(
-        'relative min-h-screen text-white antialiased',
+        'relative min-h-screen text-ink antialiased',
         withDock ? 'pb-[calc(env(safe-area-inset-bottom)+7rem)]' : 'pb-16',
       )}
     >

@@ -10,7 +10,7 @@ function RoomsPage() {
       theme="suite"
       notice={
         <InfoNote icon="receipt_long">
-          <strong className="block font-semibold text-white">{ROOMS.gst}</strong>
+          <strong className="block font-semibold text-ink">{ROOMS.gst}</strong>
           {ROOMS.notice}
         </InfoNote>
       }

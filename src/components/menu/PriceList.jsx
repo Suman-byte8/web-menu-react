@@ -13,7 +13,7 @@ function ColumnPrice({ item, column }) {
           {formatPrice(option.price)}
         </>
       ) : (
-        <span aria-hidden="true" className="text-white/20">
+        <span aria-hidden="true" className="text-ink/20">
           —
         </span>
       )}
@@ -29,7 +29,7 @@ function PriceList({ items, columns }) {
   return (
     <div className="glass-card reveal rounded-[24px] px-4 py-1">
       {columns && (
-        <div aria-hidden="true" className="flex items-center justify-end gap-2 border-b border-white/8 py-3">
+        <div aria-hidden="true" className="flex items-center justify-end gap-2 border-b border-ink/8 py-3">
           <span className="mr-auto flex size-8 items-center justify-center rounded-full bg-ember/12 text-ember">
             <Icon name="local_bar" filled className="text-[17px]" />
           </span>
@@ -44,11 +44,11 @@ function PriceList({ items, columns }) {
         </div>
       )}
 
-      <ul className="divide-y divide-white/6">
+      <ul className="divide-y divide-ink/6">
         {items.map((item) => (
           <li key={item.id} className="flex items-center gap-2 py-3">
             <div className="min-w-0 flex-1">
-              <p className="font-headline text-title-md font-semibold text-white">{item.name}</p>
+              <p className="font-headline text-title-md font-semibold text-ink">{item.name}</p>
               {item.description && <p className="font-body text-body-sm text-smoke">{item.description}</p>}
             </div>
 

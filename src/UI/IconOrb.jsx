@@ -21,14 +21,14 @@ function IconOrb({ icon = 'restaurant', size = 'md', animated = false, className
 
   return (
     <span aria-hidden="true" className={cn('relative flex shrink-0 items-center justify-center', s.box, className)}>
-      <span className={cn('absolute inset-0 rounded-full bg-ember/35', s.glow, animated && 'animate-breathe')} />
-      <span className="absolute inset-0 rounded-full border border-white/14 bg-[linear-gradient(135deg,rgb(255_255_255/0.16),rgb(255_255_255/0.04)_45%,rgb(255_255_255/0.08))] shadow-[inset_1px_1px_0_rgb(255_255_255/0.22),0_10px_30px_-8px_rgb(0_0_0/0.5)]" />
-      <span className="absolute inset-[16%] rounded-full bg-[radial-gradient(circle_at_35%_30%,rgb(255_179_71/0.45),rgb(255_138_0/0.12)_60%,transparent_75%)]" />
+      <span className={cn('absolute inset-0 rounded-full bg-ember/12', s.glow, animated && 'animate-breathe')} />
+      <span className="absolute inset-0 rounded-full border border-ember/15 bg-[linear-gradient(135deg,#ffffff,#fff3e4)] shadow-[0_8px_20px_-10px_rgb(120_60_0/0.35)]" />
+      <span className="absolute inset-[16%] rounded-full bg-[radial-gradient(circle_at_35%_30%,rgb(255_179_71/0.35),rgb(255_138_0/0.08)_60%,transparent_75%)]" />
       <Icon
         name={icon}
         filled
         className={cn(
-          'relative text-honey drop-shadow-[0_0_12px_rgb(255_138_0/0.7)]',
+          'relative text-ember',
           s.icon,
           animated && 'animate-float',
         )}

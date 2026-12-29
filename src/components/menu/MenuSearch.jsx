@@ -16,14 +16,14 @@ function MenuSearch({ value, onChange, placeholder = 'Search the menu' }) {
         autoComplete="off"
         spellCheck="false"
         // 16px text: smaller would make iOS zoom in on focus.
-        className="h-full min-w-0 flex-1 bg-transparent font-body text-body-lg text-white outline-none placeholder:text-smoke"
+        className="h-full min-w-0 flex-1 bg-transparent font-body text-body-lg text-ink outline-none placeholder:text-smoke"
       />
       {value && (
         <button
           type="button"
           onClick={() => onChange('')}
           aria-label="Clear search"
-          className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/8 text-mist transition-transform active:scale-90"
+          className="flex size-9 shrink-0 items-center justify-center rounded-full bg-ink/8 text-mist transition-transform active:scale-90"
         >
           <Icon name="close" className="text-[18px]" />
         </button>

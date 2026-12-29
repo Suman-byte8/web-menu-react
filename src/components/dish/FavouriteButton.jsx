@@ -21,7 +21,7 @@ function FavouriteButton({ dishId, dishName }) {
         key={String(isFavourite)}
         name="favorite"
         filled
-        className={cn('text-[21px]', isFavourite ? 'animate-pop text-white' : 'text-white/90')}
+        className={cn('text-[21px]', isFavourite ? 'animate-pop text-white' : 'text-ink/90')}
       />
     </button>
   )

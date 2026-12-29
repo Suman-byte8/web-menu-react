@@ -18,7 +18,7 @@ function DietFilter({ value, onChange }) {
     <div
       role="group"
       aria-label="Filter by diet"
-      className="relative flex items-center rounded-full border border-white/8 bg-white/5 p-1"
+      className="relative flex items-center rounded-full border border-ink/8 bg-ink/5 p-1"
     >
       <span
         aria-hidden="true"
@@ -38,7 +38,7 @@ function DietFilter({ value, onChange }) {
             onClick={() => onChange(option.id)}
             className={cn(
               'relative z-10 flex h-9 flex-1 items-center justify-center gap-1.5 rounded-full font-body text-label-md whitespace-nowrap transition-colors duration-300 ease-swift active:scale-95',
-              active ? 'font-bold text-white' : 'text-mist hover:text-white',
+              active ? 'font-bold text-white' : 'text-mist hover:text-ink',
             )}
           >
             {isDiet && <DietMark diet={option.id} size="sm" className={cn(active && 'bg-white')} />}

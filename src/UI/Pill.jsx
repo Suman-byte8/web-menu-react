@@ -2,8 +2,8 @@ import { cn } from '../lib/cn.js'
 import Icon from './Icon.jsx'
 
 const VARIANTS = {
-  glass: 'glass text-white',
-  soft: 'border border-white/10 bg-white/6 text-mist',
+  glass: 'glass text-ink',
+  soft: 'border border-ink/10 bg-ink/6 text-mist',
   accent: 'border border-ember/30 bg-ember/12 text-honey',
 }
 

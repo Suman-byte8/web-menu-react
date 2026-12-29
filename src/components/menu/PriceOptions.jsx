@@ -20,13 +20,13 @@ function PriceOptions({ options, size = 'sm', className }) {
         <li
           key={option.label}
           className={cn(
-            'inline-flex items-center border border-white/8 bg-white/5 font-body font-medium text-mist',
+            'inline-flex items-center border border-ink/8 bg-ink/5 font-body font-medium text-mist',
             SIZES[size],
           )}
         >
           {option.diet && <DietMark diet={option.diet} size="sm" />}
           <span>{option.label}</span>
-          <span className="font-bold text-white tabular-nums">{formatPrice(option.price)}</span>
+          <span className="font-bold text-ink tabular-nums">{formatPrice(option.price)}</span>
         </li>
       ))}
     </ul>

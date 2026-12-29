@@ -18,7 +18,7 @@ function MenuHero({ eyebrow, title, description, image, alt, count, theme = MENU
       <div className="absolute inset-0 -z-10">
         <ImageOverlay src={image} alt={alt} large eager scrim="none" className="size-full" imgClassName="scale-105">
           <div className={cn('absolute inset-0 bg-linear-to-t', theme.heroShade)} />
-          <div className="absolute inset-x-0 top-0 h-28 bg-linear-to-b from-night/70 to-transparent" />
+          <div className="absolute inset-x-0 top-0 h-32 bg-linear-to-b from-page/95 via-page/70 to-transparent" />
           <div className={cn('absolute inset-0', theme.heroGlow)} />
         </ImageOverlay>
       </div>
@@ -40,7 +40,7 @@ function MenuHero({ eyebrow, title, description, image, alt, count, theme = MENU
               {eyebrow}
             </Pill>
           )}
-          <h1 className="mt-3 font-headline text-display-md-mobile text-balance text-white md:text-display-md">
+          <h1 className="mt-3 font-headline text-display-md-mobile text-balance text-ink md:text-display-md">
             {title}
           </h1>
           {description && (
