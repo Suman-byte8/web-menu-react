@@ -65,7 +65,8 @@ ErrorDocument 404 /404.html
 
   # Point agents to the plain-text versions
   <FilesMatch "^index\.(html|md)$">
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\""
+    # (no quoted values: LiteSpeed would send the escaping backslashes too)
+    Header set Link "</llms.txt>; rel=describedby, </index.md>; rel=alternate, </sitemap.xml>; rel=sitemap"
   </FilesMatch>
 
   # Any site or agent may read the MCP server card
