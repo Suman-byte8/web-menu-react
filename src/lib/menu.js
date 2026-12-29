@@ -43,7 +43,7 @@ export function filterMenuByDiet(categories, diet) {
 }
 
 /** Lower-case, accent-free text for matching ("Crème" → "creme"). */
-const normalise = (text) =>
+export const normalise = (text) =>
   String(text ?? '')
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')

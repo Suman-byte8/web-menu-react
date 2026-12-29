@@ -3,7 +3,7 @@
 Guest-facing menu for SILK INN, Malda: the Cocoon restaurant, the Bottoms Up
 bar and in-room dining, with a detail page for every dish.
 
-Live: https://menu-silkinn.netlify.app (kept out of search engines on purpose).
+Live: https://menu.hotelsilkinn.com (readable by AI agents, but `noindex`: not listed by search engines).
 
 Built with React 19, React Router 8, Vite 8 and Tailwind CSS 4.
 
@@ -75,16 +75,29 @@ loaded by URL with `photo('key')`.
 
 ## Deployment
 
-Hosted on **Netlify**, configured by `netlify.toml`:
+The main site, https://menu.hotelsilkinn.com, is on **Hostinger** (LiteSpeed), configured by
+`public/.htaccess`. A copy at https://menu-silkinn.netlify.app is on **Netlify**, configured by
+`netlify.toml`. Both build and publish on every push to `main`:
 
 - build `npm run build`, publish `dist`, Node 22
-- every path falls back to `index.html`, so links like `/dish/...` work when opened directly
+- one HTML file per page, so links like `/dish/...` work when opened directly; unknown paths get a real 404
 - security headers, long caching for hashed files, and `X-Robots-Tag: noindex`
 
-`public/.htaccess` holds the same rules for Apache / LiteSpeed hosting
-(e.g. Hostinger) in case the site moves. Netlify ignores it.
+Keep the two files in step.
 
-The site address used in link previews is set in `.env` (`VITE_SITE_URL`).
+The site address used in canonical links, the sitemap and link previews is set in `.env` (`VITE_SITE_URL`).
+
+## Search and AI agents
+
+`scripts/agent-files.js` runs at the end of every build and writes, from `src/data/`:
+a static HTML and Markdown copy of each page with JSON-LD, `404.html`, `sitemap.xml`,
+`llms.txt`, `menu.json` and the MCP server card. Nothing to update by hand when the menu changes.
+
+- Hotel phone, email, address and links: `HOTEL` in `src/data/site.js`.
+- `public/mcp.php` is a small read-only MCP server at `/mcp` (Hostinger only).
+  `src/lib/webmcp.js` offers the same tools inside the browser.
+- Crawler rules and Content Signals: `public/robots.txt`.
+- **Adding a route?** Add it to the rewrite rules in `public/.htaccess` and to `agent-files.js`.
 
 ## Project structure
 

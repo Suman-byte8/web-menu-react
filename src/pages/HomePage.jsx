@@ -2,6 +2,7 @@ import { useState } from 'react'
 import {
   BrandNote,
   ChefPicks,
+  ContactFooter,
   HeroSection,
   HomeSearch,
   MenuCollections,
@@ -45,6 +46,7 @@ function HomePage() {
           <ChefPicks />
           <MenuCollections />
           <BrandNote />
+          <ContactFooter />
         </>
       )}
     </PageLayout>

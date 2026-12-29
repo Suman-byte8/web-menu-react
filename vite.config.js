@@ -1,6 +1,7 @@
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
+import agentFiles from './scripts/agent-files.js'
 import { ICON_NAMES } from './src/lib/icons.js'
 
 /**
@@ -17,5 +18,5 @@ function materialIconSubset() {
 }
 
 export default defineConfig({
-  plugins: [react(), tailwindcss(), materialIconSubset()],
+  plugins: [react(), tailwindcss(), materialIconSubset(), agentFiles()],
 })

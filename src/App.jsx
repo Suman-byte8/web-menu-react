@@ -1,4 +1,4 @@
-import { createBrowserRouter, Navigate, RouterProvider } from 'react-router'
+import { createBrowserRouter, RouterProvider } from 'react-router'
 import { ROUTES } from './data/site.js'
 import { transitionLoader } from './lib/transition.js'
 import DockLayout from './shared/DockLayout.jsx'
@@ -33,8 +33,7 @@ const router = createBrowserRouter([
       },
       // Dish detail has its own header and no dock
       page(ROUTES.dish, () => import('./pages/DishPage.jsx')),
-      // Unknown paths go back to the home page.
-      { path: '*', element: <Navigate to={ROUTES.home} replace /> },
+      page('*', () => import('./pages/NotFoundPage.jsx')),
     ],
   },
 ])

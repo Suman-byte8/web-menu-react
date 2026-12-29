@@ -5,7 +5,7 @@ import { ROUTES } from '../data/site.js'
 import { categoryAnchor, categoryIcon, itemDiets, priceRange, searchMenu } from './menu.js'
 
 /** Every menu. Each lists its own items; a dish page belongs to exactly one menu. */
-const MENUS = [
+export const MENUS = [
   { id: 'restaurant', label: 'Dine-In', route: ROUTES.restaurant, categories: RESTAURANT_MENU },
   { id: 'bar', label: 'Bar', route: ROUTES.bar, categories: BAR_MENU },
   { id: 'rooms', label: 'Rooms', route: ROUTES.rooms, categories: ROOMS_MENU },

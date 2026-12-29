@@ -19,7 +19,7 @@
       content="Digital menu for SILK INN, Malda: Cocoon restaurant, Bottoms Up bar and in-room dining."
     />
 
-    <!-- Private menu: keep out of search engines (also sent as an X-Robots-Tag header). -->
+    <!-- Not listed by search engines (also sent as an X-Robots-Tag header). -->
     <meta name="robots" content="noindex, nofollow" />
 
     <!-- Icons & install -->
@@ -28,7 +28,14 @@
     <!-- White from the first paint, before the app loads -->
     <style>
       html { background: #ffffff; }
+      /* The build puts each page's text in #root for crawlers and AI agents
+         (scripts/agent-files.js). .boot covers it until the app replaces it. */
+      .boot { position: fixed; inset: 0; z-index: 1; background: #ffffff; }
+      .static { max-width: 48rem; margin: 0 auto; padding: 1.5rem; }
     </style>
+    <noscript><style>.boot { display: none; }</style></noscript>
+    <!-- Page address, filled in per page by the build along with the JSON-LD -->
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -60,7 +67,6 @@
     />
   </head>
   <body>
-    <noscript>Please turn on JavaScript to view the SILK INN menu.</noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

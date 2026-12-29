@@ -15,6 +15,28 @@ export const BRAND = {
   note: 'Please notify your captain of any dietary preferences.',
 }
 
+/** Contact details and links, as published on hotelsilkinn.com. */
+export const HOTEL = {
+  name: 'Hotel Silk Inn',
+  url: 'https://hotelsilkinn.com',
+  phone: '+919332008620',
+  phoneText: '+91 93320 08620',
+  email: 'info@hotelsilkinn.com',
+  street: 'Shimultala, Sunny Park',
+  city: 'Malda',
+  region: 'West Bengal',
+  postalCode: '732101',
+  pages: [
+    { label: 'About', href: 'https://hotelsilkinn.com/about' },
+    { label: 'Contact', href: 'https://hotelsilkinn.com/contact' },
+    { label: 'Privacy', href: 'https://hotelsilkinn.com/privacy' },
+  ],
+  social: [
+    { label: 'Instagram', href: 'https://www.instagram.com/hotel.silkinn' },
+    { label: 'Facebook', href: 'https://www.facebook.com/hotelsilkinn' },
+  ],
+}
+
 export const HERO = {
   pageTitle: 'SILK INN Malda — Discover Our Menu',
   greeting: 'Welcome to SILK INN',

@@ -10,17 +10,15 @@
   # Vite 8 needs Node 20.19+ or 22.12+
   NODE_VERSION = "22"
 
-# Single-page app: React Router handles every path (/restaurant, /dish/...).
-# Real files (assets, icons, robots.txt) are served first.
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+# The build writes one HTML file per page (/restaurant → restaurant.html), so
+# no catch-all is needed: unknown addresses get 404.html with a real 404.
+# Main site: https://menu.hotelsilkinn.com (Hostinger). Markdown by Accept
+# header and the MCP server (/mcp) run only there; see public/.htaccess.
 
 [[headers]]
   for = "/*"
   [headers.values]
-    # Private menu: keep every page out of search results
+    # Keep every page out of search results (crawlers may still read them)
     X-Robots-Tag = "noindex, nofollow"
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
@@ -31,6 +29,24 @@
     # Google Tag Manager / Analytics. The sha256 is the inline Tag Manager script in
     # index.html: if that script changes, update it (the browser console shows the new one)
     Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-WFRMLsMGdvJeEZAYZrUympeBpc2cT0AELK1vPulFTTM=' https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://thumb.wikimedia.org https://upload.wikimedia.org https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+
+# Point agents to the plain-text versions
+[[headers]]
+  for = "/"
+  [headers.values]
+    Link = "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\""
+
+[[headers]]
+  for = "/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+
+[[headers]]
+  for = "/.well-known/mcp/server-card.json"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET"
+    Access-Control-Allow-Headers = "Content-Type"
 
 # Hashed build files never change: cache for a year
 [[headers]]

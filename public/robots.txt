@@ -1,5 +1,9 @@
 # SILK INN Malda — digital menu
-# The menu is for guests (QR codes and shared links), not for search engines.
-# Pages also send "noindex" (X-Robots-Tag header + meta tag).
+# Crawlers and AI agents may read every page. Pages still send "noindex"
+# (X-Robots-Tag header + meta tag), so search engines don't list them; a
+# crawler has to be allowed in to see that.
 User-agent: *
-Disallow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: %VITE_SITE_URL%/sitemap.xml
